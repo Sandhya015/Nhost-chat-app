@@ -4,7 +4,7 @@ import { NhostNextProvider } from '@nhost/nextjs'
 import { NhostApolloProvider } from '@nhost/react-apollo'
 import { Toaster } from 'react-hot-toast'
 
-import { nhost } from '../lib/nhost'
+import nhost from '../lib/nhost' // ✅ correct for default export
 
 function MyApp({ Component, pageProps }: AppProps) {
   return (
